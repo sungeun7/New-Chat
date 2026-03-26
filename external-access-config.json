@@ -1,0 +1,10 @@
+{
+  "forcePublicIP": true,
+  "publicIPOverride": "",
+  "allowLocalFallback": true,
+  "useTailScale": true
+}
+
+
+
+

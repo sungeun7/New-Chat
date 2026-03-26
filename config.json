@@ -1,0 +1,11 @@
+{
+  "serverIP": "",
+  "serverPort": 3000,
+  "autoDetect": true,
+  "publicIP": "59.10.19.231",
+  "fixedPublicIP": "",
+  "usePortForwardingOnly": false,
+  "localIP": "192.168.0.23",
+  "cloudflareTunnelHost": "biggest-useful-pete-avon.trycloudflare.com",
+  "cloudflareTunnelPort": 443
+}

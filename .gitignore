@@ -1,0 +1,28 @@
+# 임시 파일
+temp-loading.html
+temp-error.html
+
+# Node modules
+node_modules/
+
+# 빌드 출력
+dist/
+build/
+
+# 로그 파일
+*.log
+npm-debug.log*
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# IDE 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 환경 변수
+.env
+.env.local
